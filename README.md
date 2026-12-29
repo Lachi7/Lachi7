@@ -5,7 +5,7 @@
   <a href="mailto:n.aliyeva@ufaz.az"><img src="https://img.shields.io/badge/Email-n.aliyeva%40ufaz.az-ff8a6b?style=for-the-badge" alt="Email"></a>
 </p>
 
-I'm a final-year Computer Science student in the double degree of the **French-Azerbaijani University (UFAZ)** and the **University of Strasbourg**, an AI researcher, and a startup founder. I've co-authored a paper on whether language models explain themselves honestly, built speech and document AI in industry, and won local and international competitions.
+I'm a final-year Computer Science student in the double degree of the **French-Azerbaijani University (UFAZ)** and the **University of Strasbourg**, an AI researcher, and a startup founder. I've co-authored a peer-reviewed IEEE conference paper on whether language models explain themselves honestly, built speech and document AI in industry, and won local and international competitions.
 
 <p align="center">
   <img src="assets/huawei.svg" width="200" alt="Third Prize: Huawei ICT Global Final + Women in Tech Award Shenzhen, China · 2026">
@@ -16,10 +16,12 @@ I'm a final-year Computer Science student in the double degree of the **French-A
 
 ## 🔬 Research
 
-**An Interpretable Cardiovascular Risk Prediction Framework: XGBoost, SHAP, DiCE Counterfactuals, and Fidelity-Verified LLM Reasoning**
-<br>A. Ismayilova, **N. Aliyeva**, N. El Kadhi · **IEEE-EMBS BHI 2026**, Hong Kong
+### An Interpretable Cardiovascular Risk Prediction Framework: XGBoost, SHAP, DiCE Counterfactuals, and Fidelity-Verified LLM Reasoning
 
-> **When a language model grades its own medical explanations, it is too generous.** Designed an independent check in which a second model re-reads each explanation. Agreement with the real evidence fell from 0.925–0.998 to 0.616–0.918 (rank correlation).
+A. Ismayilova, **N. Aliyeva**, N. El Kadhi
+<br>**Peer-reviewed and accepted for poster presentation** at the IEEE-EMBS International Conference on Biomedical and Health Informatics, Hong Kong, December 2026
+
+**When a language model grades its own medical explanations, it is too generous.** Designed an independent check in which a second model re-reads each explanation. Agreement with the real evidence fell from 0.925–0.998 to 0.616–0.918 (rank correlation).
 
 Tested with three open models on intensive-care data from MIMIC-IV, with external validation on eICU.
 
