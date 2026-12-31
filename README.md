@@ -19,7 +19,7 @@ I'm a final-year Computer Science student in the double degree of the **French-A
 ### An Interpretable Cardiovascular Risk Prediction Framework: XGBoost, SHAP, DiCE Counterfactuals, and Fidelity-Verified LLM Reasoning
 
 A. Ismayilova, **N. Aliyeva**, N. El Kadhi
-<br>**Peer-reviewed and accepted for poster presentation** at the IEEE-EMBS International Conference on Biomedical and Health Informatics, Hong Kong, December 2026
+<br>**Peer-reviewed and presented as a poster** at the IEEE-EMBS International Conference on Biomedical and Health Informatics, Hong Kong, December 2026
 
 **When a language model grades its own medical explanations, it is too generous.** Designed an independent check in which a second model re-reads each explanation. Agreement with the real evidence fell from 0.925–0.998 to 0.616–0.918 (rank correlation).
 
