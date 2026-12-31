@@ -23,7 +23,7 @@ A. Ismayilova, **N. Aliyeva**, N. El Kadhi
 
 **When a language model grades its own medical explanations, it is too generous.** Designed an independent check in which a second model re-reads each explanation. Agreement with the real evidence fell from 0.925–0.998 to 0.616–0.918 (rank correlation).
 
-Tested with three open models on intensive-care data from MIMIC-IV, with external validation on eICU.
+Tested with three open models on intensive-care data from MIMIC-IV. The risk model was also validated on eICU.
 
 ## 🔭 What I'm working on
 
